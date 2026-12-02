@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="'viewport" content="width=device-width, inital-scale=1.0">
+    <title>The Bubble Hunt</title>
+    <link rel="stylesheet"
+        href=".assets/css/styles.css">
+</head>
+
+<body>
+    <h1>The Bubble Hunt</h1>
+
+    <p>Find and click the green bubble!</p>
+
+    <h5>score: <span id="score">0</span></h5>
+    <div id="settings">
+        <h3>Game Settings</h3>
+
+        <label for="color-settings">Color Palette:</label>
+        <select id="color-setting">
+            <option value="default">Default</option>
+            <option value="friendly">Colorblind-Friendly</option>
+            <option value="grayscale">Grayscale</option>
+        </select>
+
+        <br><br>
+
+        <label for="speed-setting">Movement Speed:</label>
+        <select id="speed-setting">
+            <option value="0.5">Slow</option>
+            <option value="1">Normal</option>
+            <option value="2">Fast</option>
+        </select>
+
+        <br><br>
+
+        <button id="pause-button">Pause</button>
+    </div>
+
+    <div id="game-area"></div>
+
+    <script src=".assets/js/script.js"></script>
+
+
+</body>
+
+</html>
